@@ -1,0 +1,9 @@
+# Fichiers macOS
+.DS_Store
+
+# Fichiers compilés en C
+*.o
+jeu
+
+# Fichiers MP3
+mp3/
